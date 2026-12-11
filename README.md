@@ -1,73 +1,58 @@
-# 👋 Hi, I'm Adegbiji Abdulquadri Olanrewaju
+# 👋 Hi, I'm Abdulquadri Adegbiji
 
-### 🚀 Backend Engineer | DevOps Specialist | Cloud-Native Builder | Data Systems Architect
+## I build production AI systems that solve real problems
 
-Welcome to my GitHub! I'm a **backend-focused engineer** with a strong foundation in **DevOps and data systems**. I specialize in building scalable, resilient backend architectures and deploying robust infrastructure-as-code across cloud environments.
+Most AI systems work in demos but break in production. I build systems that don't.
 
-With deep hands-on experience in **Python, Node.js,C#/.NET Core, CI/CD, and distributed systems**, I craft high-performance APIs, containerized services, and secure data pipelines.
+### What I Do
 
----
+- **High-Throughput Data Systems** — Financial platforms, payment settlements, real-time streaming
+- **AI Infrastructure** — Agent systems, MCP servers, observability pipelines
+- **Privacy-Preserving ML** — Federated learning, semi-supervised medical imaging
+- **Developer Tooling** — Scaffolding tools, DAG engines, resilient infrastructure
 
-## 💼 What I Do
+### Current Work
 
-### 🔹 **Backend Engineering**
-- Design and implement **RESTful and event-driven APIs** using **Node.js**, **Laravel**, and **Python frameworks** (FastAPI, Flask, Django)
-- Build **modular, testable microservices** integrated with SQL/NoSQL databases
-- Create backend logic for **fintech systems**, **multisig coordination**, and real-time analytics
+- **QuantCoreAI** (qntcore.ai) — Multi-asset financial analytics with AEGIS AI agent
+- **M.Sc. Thesis** — Dual-Teacher Adaptive Agreement for semi-supervised CT segmentation (defended Nov 2026)
+- **QuadStack** — Turborepo full-stack scaffolding CLI (npm package)
+- **Akole** — DAG performance management engine
 
-### 🔹 **DevOps & Cloud Infrastructure**
-- Automate deployments using **Docker**, **GitHub Actions**, **Terraform**, and **CI/CD pipelines**
-- Manage scalable services on **AWS** (EC2, S3, RDS, Lambda), **GCP**, and **Linux servers**
-- Set up monitoring, alerting, and logging systems for high observability
+### Problem Domains
 
-### 🔹 **Data Engineering**
-- Build and orchestrate **ETL/ELT pipelines** with **Airflow**, **Kafka**, and **Spark**
-- Transform, load, and manage multi-terabyte datasets for real-time and batch workflows
-- Automate ingestion from APIs, databases, and streaming sources into data lakes or warehouses
+- Fintech & trading infrastructure
+- Healthcare AI (federated learning, medical imaging)
+- AI safety & agent systems
+- Developer tooling for real-world constraints
 
----
+### Recent Milestones
 
-## 🧠 Core Skills & Tools
+- ✅ M.Sc. Computer Science defended (Nov 2026)
+- ✅ Advanced to Cambridge ERA:AI Winter Fellowship 2027 technical assessment
+- ✅ Advanced to AI Security Bootcamp London technical assessment
+- ✅ 1,549 contributions in the last year
 
-| Area | Tools |
-|------|-------|
-| **Languages** | Python, JavaScript, TypeScript,C#/. SQL, Bash |
-| **Backend** | FastAPI, Flask, Django, Laravel, Node.js, Express.js,NET Core, |
-| **Cloud/DevOps** | AWS, GCP, Docker, Terraform, GitHub Actions, Nginx, C#/.NET Core, |
-| **Databases** | PostgreSQL, MongoDB, MySQL, Redis |
-| **Data & Pipeline Tools** | Pandas, Airflow, Spark, Kafka, Prefect |
-| **Monitoring/Logging** | Prometheus, Grafana, ELK Stack |
+### Tech Stack
 
----
+- **Languages:** Python, TypeScript, JavaScript, C#/.NET, SQL, Bash
+- **Backend:** FastAPI, Flask, Django, Node.js, NestJS, Laravel, .NET Core
+- **Cloud/DevOps:** AWS, GCP, Docker, Terraform, GitHub Actions, Nginx
+- **Databases:** PostgreSQL, MongoDB, MySQL, Redis
+- **ML/Data:** PyTorch, TensorFlow Federated, Scikit-learn, Pandas, Airflow, Spark, Kafka
+- **Monitoring:** Prometheus, Grafana, ELK Stack
 
-## 🔥 Current Projects
+### Let's Connect
 
-- 🏦 Coordinating a **Bitcoin multisig vault system** for digital lending
-- 📊 Implementing **real-time dashboards** with backend performance metrics & blockchain logs
-- ⚙️ Developing **Python CLI tools** for managing cloud-native workflows
-- 📦 Deploying containerized services using **IaC & GitHub Actions**
+I'm open to remote roles in:
+- Senior Backend Engineering
+- Applied AI Infrastructure
+- Solutions Architecture
+- Forward Deployed Engineering
+- ML/AI Research
 
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=harbdhulquadri&show_icons=true&theme=radical" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harbdhulquadri&layout=compact&theme=radical" width="49%" />
-</div>
+🔗 Portfolio: https://abdulquadri-adegbiji.vercel.app/
+💼 LinkedIn: https://linkedin.com/in/adegbiji
 
 ---
 
-## 🌐 Let’s Connect
-
-<a href="https://www.linkedin.com/in/adegbiji" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-&nbsp;
-<a href="mailto:adegbijiquadri@gmail.com">
-    <img src="https://img.shields.io/badge/email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
----
-
-Let’s build secure, scalable systems—one container and deployment at a time.
+**Note:** I also maintain an older GitHub account (@adegbiji) but this is my primary, active account with all current work.
